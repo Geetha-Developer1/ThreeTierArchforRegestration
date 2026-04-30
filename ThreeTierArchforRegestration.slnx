@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="BLL/BLL.csproj" Id="02de838e-d8f4-4ee1-906b-28896b34df54" />
+  <Project Path="DAL/DAL.csproj" Id="7ae21b0d-96d6-442f-a76e-c40e5a4e165e" />
+  <Project Path="ThreeTierArchforRegestration/ThreeTierArchforRegestration.csproj" Id="18d89533-5e0c-4d2d-bf8c-60661ff09c6e" />
+</Solution>
